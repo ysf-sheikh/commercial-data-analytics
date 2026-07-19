@@ -1,4 +1,5 @@
 # Retail Strategy & Category Performance Analytics Engine
+## Quantium Data Analytics Simulation
 
 An end-to-end retail commercial intelligence system. This toolkit processes high-volume transactional logs, profiles granular consumer cohorts, and evaluates experimental regional layout optimizations through statistical control matching.
 
@@ -55,3 +56,8 @@ Ensure Python 3.9+ is available on your local instance. Install dependencies via
 ```bash
 pip install -r requirements.txt
 ```
+
+---
+
+## Certification
+<img width="1951" height="1373" alt="Quantium Data Analysis" src="https://github.com/user-attachments/assets/69580e5c-92c0-493e-b43c-31307c60a7bd" />
